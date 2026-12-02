@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Currículo — Ryan Ferreira Barros</title>
+  <meta name="description" content="Currículo em HTML/CSS de Ryan Ferreira Barros" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <article class="cv-wrap" role="article" aria-label="Currículo">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" aria-label="Informações pessoais">
+      <div class="photo" aria-hidden="true">
+        <img src="fotominha.png" alt="Foto de Ryan Ferreira Barros"
+          style="width:100%;height:100%;object-fit:cover;border-radius:10px;" />
+      </div>
+      <div class="profile">
+        <div class="name">Ryan Ferreira Barros</div>
+        <div class="role">Desenvolvedor de Software Técnico</div>
+      </div>
+
+      <div class="contact">
+        <h3>Contato</h3>
+        <p><strong>Email:</strong> <br><a href="mailto:ryanferreira4883@gmail.com">ryanferreira4883@gmail.com</a></p>
+        <p><strong>Localização:</strong> <br>Belo Horizonte, Brasil</p>
+
+        <div style="margin-top:10px">
+          <a class="muted" href="https://github.com/ryanferreira">GitHub</a>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Competências Técnicas</h3>
+        <div class="skill-list">
+          <span class="skill">Java / Spring Boot</span>
+          <span class="skill">Node.js / TypeScript</span>
+          <span class="skill">Python / FastAPI</span>
+          <span class="skill">C/C++</span>
+          <span class="skill">Flutter / Dart</span>
+          <span class="skill">SQL / Docker</span>
+          <span class="skill">Linux Hardening / Bash</span>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Idiomas</h3>
+        <p class="muted">Português — Nativo</p>
+        <p class="muted">Inglês — Técnico / Leitura fluente</p>
+      </div>
+
+      <div class="section">
+        <h3>Certificações</h3>
+        <span class="tag">Administrando Banco de Dados</span>
+        <span class="tag">Python 3 Avançado</span>
+        <span class="tag">Inteligência Artificial</span>
+        <span class="tag">Fundamentos do Hardware</span>
+      </div>
+
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+      <header class="headline">
+        <div>
+          <h2 style="margin:0">Ryan Ferreira Barros</h2>
+          <div class="muted">Desenvolvedor técnico focado em Backend, DevSecOps e resolução de problemas na causa raiz.
+          </div>
+        </div>
+        <div style="text-align:right">
+          <div class="muted">Belo Horizonte, MG</div>
+        </div>
+      </header>
+
+      <section class="summary item">
+        <h3>Resumo profissional</h3>
+        <p class="desc">Desenvolvedor com foco em entendimento sistêmico, atuando desde a camada de hardware e kernel
+          Linux (Arch) até a arquitetura de alto nível em microsserviços. Experiência comprovada em ambientes
+          críticos, automação, cibersegurança (Secure Coding e OWASP Top 10) e entrega de soluções escaláveis utilizando
+          conteinerização e tipagem estrita.</p>
+      </section>
+
+      <section class="experience item">
+        <h3>Experiência Profissional</h3>
+
+        <div class="exp-row">
+          <div class="meta">
+            <div>
+              <h4>Tribunal Regional do Trabalho da 3ª Região — Assistente de Suporte Técnico</h4>
+              <div class="muted">2025</div>
+            </div>
+          </div>
+          <p class="desc">Atuação direta na garantia de disponibilidade de sistemas institucionais, resolução de
+            downtime e atendimento a usuários em infraestrutura de missão crítica e elevada exigência.</p>
+        </div>
+
+        <div class="exp-row">
+          <div class="meta">
+            <div>
+              <h4>Prefeitura de Nova Lima — Estagiário de Suporte Técnico</h4>
+              <div class="muted">2023 — 2024</div>
+            </div>
+          </div>
+          <p class="desc">Diagnóstico presencial de infraestrutura de rede, manutenção e resolução de problemas desde a
+            camada física até o software final do usuário.</p>
+        </div>
+      </section>
+
+      <section class="item">
+        <h3>Educação</h3>
+        <div style="margin-top:8px">
+          <h4>PUC Minas — Bacharelado em Ciência da Computação</h4>
+          <div class="muted">Previsão de conclusão: 2026 — 2029</div>
+          <p class="desc">Base matemática rigorosa abrangendo Algoritmos, Estruturas de Dados, Sistemas Operacionais,
+            Inteligência Artificial e Engenharia de Software.</p>
+        </div>
+      </section>
+
+      <section class="item">
+        <h3>Projetos de Destaque</h3>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:12px; margin-top:10px">
+
+          <div style="padding:10px; border-radius:8px; border:1px solid rgba(15,23,42,0.04)">
+            <strong>Grene (IoT / Edge Computing)</strong>
+            <p class="muted">Integração de firmware IoT programado em C/C++ para o microcontrolador ESP32 focado na
+              leitura de sensores ambientais, conectado a um backend via API REST.</p>
+          </div>
+
+          <div style="padding:10px; border-radius:8px; border:1px solid rgba(15,23,42,0.04)">
+            <strong>DevStore (E-commerce / Full-Stack)</strong>
+            <p class="muted">Plataforma escalável construída com Node.js, TypeScript e React, orquestrada em contêineres
+              Docker e protegida por autenticação JWT (Secure-by-design).</p>
+          </div>
+
+          <div style="padding:10px; border-radius:8px; border:1px solid rgba(15,23,42,0.04)">
+            <strong>Movie Queue (Mobile / PWA)</strong>
+            <p class="muted">Aplicativo de decisão social de filmes desenvolvido em Flutter/Dart e integrado ao Firebase
+              (Authentication/Firestore) para distribuição em Android e Web.</p>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+  </article>
+</body>
+
+</html>
